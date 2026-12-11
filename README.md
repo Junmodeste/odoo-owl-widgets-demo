@@ -13,6 +13,8 @@ Il fournit `counter` (entier avec boutons − / +, sans boutons en lecture seule
 
 ![Formulaire de démo](odoo_owl_counter_widget/static/description/form.jpg)
 
+![Liste des tâches de démo, un badge par état](odoo_owl_counter_widget/static/description/list.jpg)
+
 ### À lire
 
 | Fichier | Contenu |
