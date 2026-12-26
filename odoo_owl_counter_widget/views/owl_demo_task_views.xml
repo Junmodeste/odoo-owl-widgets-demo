@@ -29,6 +29,8 @@
                         <field name="quantity" widget="counter" options="{'step': 1}"
                                readonly="state == 'done'"/>
                         <field name="state" widget="status_badge" string="Status"/>
+                        <!-- max : limite affichée par le compteur, sans bloquer la saisie -->
+                        <field name="message" widget="char_counter" options="{'max': 80}"/>
                     </group>
                 </sheet>
             </form>
