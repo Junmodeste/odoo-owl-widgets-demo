@@ -22,6 +22,7 @@ Il fournit `counter` (entier avec boutons − / +, sans boutons en lecture seule
 | [`counter_field.js`](odoo_owl_counter_widget/static/src/counter_field/counter_field.js) | Composant, `standardFieldProps`, `record.update()`, `extractProps`, enregistrement dans `registry.category("fields")` |
 | [`counter_field.xml`](odoo_owl_counter_widget/static/src/counter_field/counter_field.xml) | Template OWL, `props.readonly`, `t-on-click` |
 | [`status_badge_field.js`](odoo_owl_counter_widget/static/src/status_badge_field/status_badge_field.js) | Libellé lu dans la définition du champ, couleurs par défaut et option `colors` |
+| [`char_counter_field.js`](odoo_owl_counter_widget/static/src/char_counter_field/char_counter_field.js) | Saisie de texte avec `useInputField`, état local : `proxy`, `signal.ref`, `useEffect` |
 | [`__manifest__.py`](odoo_owl_counter_widget/__manifest__.py) | Déclaration des assets `web.assets_backend` et `web.assets_unit_tests` |
 | [`owl_widgets.test.js`](odoo_owl_counter_widget/static/tests/owl_widgets.test.js) | Tests JS hoot (`mountView`, `click`, `expect`) |
 
@@ -30,6 +31,7 @@ Utilisation dans une vue :
 ```xml
 <field name="quantity" widget="counter" options="{'step': 5}" readonly="state == 'done'"/>
 <field name="state" widget="status_badge" options="{'colors': {'done': 'success'}}"/>
+<field name="message" widget="char_counter" options="{'max': 80}"/>
 ```
 
 ### Prérequis
@@ -68,6 +70,7 @@ It ships `counter` (integer with − / + buttons, no buttons when read-only) and
 | [`counter_field.js`](odoo_owl_counter_widget/static/src/counter_field/counter_field.js) | Component, `standardFieldProps`, `record.update()`, `extractProps`, registration in `registry.category("fields")` |
 | [`counter_field.xml`](odoo_owl_counter_widget/static/src/counter_field/counter_field.xml) | OWL template, `props.readonly`, `t-on-click` |
 | [`status_badge_field.js`](odoo_owl_counter_widget/static/src/status_badge_field/status_badge_field.js) | Label read from the field definition, default colors and `colors` option |
+| [`char_counter_field.js`](odoo_owl_counter_widget/static/src/char_counter_field/char_counter_field.js) | Text input with `useInputField`, local state: `proxy`, `signal.ref`, `useEffect` |
 | [`__manifest__.py`](odoo_owl_counter_widget/__manifest__.py) | `web.assets_backend` and `web.assets_unit_tests` asset declarations |
 | [`owl_widgets.test.js`](odoo_owl_counter_widget/static/tests/owl_widgets.test.js) | Hoot JS tests (`mountView`, `click`, `expect`) |
 

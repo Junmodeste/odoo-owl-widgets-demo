@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="odoo_owl_counter_widget.CharCounterField">
+        <span t-if="this.props.readonly" t-out="this.value"/>
+        <div t-else="" class="d-flex align-items-baseline gap-2">
+            <input t-ref="this.input" t-att-id="this.props.id" type="text" class="o_input" autocomplete="off"
+                   t-on-input="this.onInput"/>
+            <small class="o_char_counter flex-shrink-0"
+                   t-att-class="this.state.length > this.props.max ? 'text-danger fw-bold' : 'text-muted'">
+                <t t-out="this.state.length"/> / <t t-out="this.props.max"/>
+            </small>
+        </div>
+    </t>
+
+</templates>

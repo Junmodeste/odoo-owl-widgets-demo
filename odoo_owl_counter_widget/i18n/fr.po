@@ -114,3 +114,14 @@ msgstr "Statut"
 #: code:addons/odoo_owl_counter_widget/static/src/status_badge_field/status_badge_field.js:0
 msgid "Status Badge"
 msgstr "Badge de statut"
+
+#. module: odoo_owl_counter_widget
+#: model:ir.model.fields,field_description:odoo_owl_counter_widget.field_owl_demo_task__message
+msgid "Message"
+msgstr "Message"
+
+#. module: odoo_owl_counter_widget
+#. odoo-javascript
+#: code:addons/odoo_owl_counter_widget/static/src/char_counter_field/char_counter_field.js:0
+msgid "Text with Character Counter"
+msgstr "Texte avec compteur de caractères"

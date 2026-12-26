@@ -10,6 +10,7 @@
         <field name="name">Deliver the goods</field>
         <field name="quantity">5</field>
         <field name="state">in_progress</field>
+        <field name="message">Hello, your order leaves our warehouse today.</field>
     </record>
     <record id="owl_demo_task_done" model="owl.demo.task">
         <field name="name">Send the invoice</field>
