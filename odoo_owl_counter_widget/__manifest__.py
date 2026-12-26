@@ -1,7 +1,7 @@
 {
-    "name": "OWL Widgets Demo (counter, status badge)",
-    "summary": "Educational OWL field widgets for Odoo 20: counter and status badge",
-    "version": "20.0.1.0.0",
+    "name": "OWL Widgets Demo",
+    "summary": "Educational OWL examples for Odoo 20: field widgets and a dashboard",
+    "version": "20.0.1.1.0",
     "category": "Hidden/Tools",
     "license": "LGPL-3",
     "author": "Koffi Modeste Junior",
