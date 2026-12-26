@@ -2,7 +2,7 @@ from odoo import api, fields, models
 
 
 class OwlDemoTask(models.Model):
-    """Modèle minimal servant de support aux deux widgets."""
+    """Modèle minimal servant de support aux exemples."""
 
     _name = "owl.demo.task"
     _description = "OWL Widgets Demo Task"

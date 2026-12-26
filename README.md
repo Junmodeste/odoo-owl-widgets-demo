@@ -8,12 +8,14 @@
 
 ## Français
 
-Le module `odoo_owl_counter_widget` montre, avec un code commenté en français, comment écrire des widgets de champ OWL pour Odoo 19.
-Il fournit `counter` (entier avec boutons − / +, sans boutons en lecture seule) et `status_badge` (champ selection affiché en badge coloré), ainsi qu'un petit modèle de démo pour les essayer.
+Le module `odoo_owl_counter_widget` montre, avec un code commenté en français, comment écrire des widgets de champ et un écran complet OWL pour Odoo 19.
+Il fournit `counter` (entier avec boutons − / +, sans boutons en lecture seule), `status_badge` (champ selection affiché en badge coloré), `char_counter` (texte avec compteur de caractères), `confirm_toggle` (interrupteur qui demande confirmation) et un tableau de bord, ainsi qu'un petit modèle de démo pour les essayer.
 
 ![Formulaire de démo](odoo_owl_counter_widget/static/description/form.jpg)
 
 ![Liste des tâches de démo, un badge par état](odoo_owl_counter_widget/static/description/list.jpg)
+
+![Tableau de bord, une carte par état](odoo_owl_counter_widget/static/description/dashboard.jpg)
 
 ### À lire
 
@@ -63,8 +65,8 @@ Koffi Modeste Junior — [@Junmodeste](https://github.com/Junmodeste)
 
 ## English
 
-The `odoo_owl_counter_widget` module shows, with code commented in French, how to write OWL field widgets for Odoo 19.
-It ships `counter` (integer with − / + buttons, no buttons when read-only) and `status_badge` (selection field shown as a colored badge), plus a small demo model to try them.
+The `odoo_owl_counter_widget` module shows, with code commented in French, how to write OWL field widgets and a full screen for Odoo 19.
+It ships `counter` (integer with − / + buttons, no buttons when read-only), `status_badge` (selection field shown as a colored badge), `char_counter` (text with a character counter), `confirm_toggle` (toggle that asks for confirmation) and a dashboard, plus a small demo model to try them.
 
 ### What to read
 
