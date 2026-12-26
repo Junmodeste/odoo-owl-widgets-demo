@@ -142,3 +142,32 @@ msgstr "Interrupteur avec confirmation"
 #: code:addons/odoo_owl_counter_widget/static/src/confirm_toggle_field/confirm_toggle_field.js:0
 msgid "Turn on \"%s\"?"
 msgstr "Activer « %s » ?"
+
+#. module: odoo_owl_counter_widget
+#: model:ir.actions.client,name:odoo_owl_counter_widget.owl_demo_dashboard_action
+#: model:ir.ui.menu,name:odoo_owl_counter_widget.owl_demo_menu_dashboard
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+#. module: odoo_owl_counter_widget
+#. odoo-javascript
+#: code:addons/odoo_owl_counter_widget/static/src/dashboard/dashboard.xml:0
+msgid "Refresh"
+msgstr "Actualiser"
+
+#. module: odoo_owl_counter_widget
+#: model:ir.ui.menu,name:odoo_owl_counter_widget.owl_demo_menu_task
+msgid "Tasks"
+msgstr "Tâches"
+
+#. module: odoo_owl_counter_widget
+#. odoo-javascript
+#: code:addons/odoo_owl_counter_widget/static/src/dashboard/dashboard.js:0
+msgid "Tasks: %s"
+msgstr "Tâches : %s"
+
+#. module: odoo_owl_counter_widget
+#. odoo-javascript
+#: code:addons/odoo_owl_counter_widget/static/src/dashboard/dashboard.xml:0
+msgid "Total quantity:"
+msgstr "Quantité totale :"

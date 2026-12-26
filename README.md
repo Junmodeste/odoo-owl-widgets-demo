@@ -24,6 +24,7 @@ Il fournit `counter` (entier avec boutons − / +, sans boutons en lecture seule
 | [`status_badge_field.js`](odoo_owl_counter_widget/static/src/status_badge_field/status_badge_field.js) | Libellé lu dans la définition du champ, couleurs par défaut et option `colors` |
 | [`char_counter_field.js`](odoo_owl_counter_widget/static/src/char_counter_field/char_counter_field.js) | Saisie de texte avec `useInputField`, état local : `useState`, `t-ref`, `useRecordObserver` |
 | [`confirm_toggle_field.js`](odoo_owl_counter_widget/static/src/confirm_toggle_field/confirm_toggle_field.js) | Hériter d'un widget d'Odoo, `useService("dialog")`, `ConfirmationDialog` |
+| [`dashboard.js`](odoo_owl_counter_widget/static/src/dashboard/dashboard.js) | Écran entier (action client) : `Layout`, services `orm` et `action`, `onWillStart` |
 | [`__manifest__.py`](odoo_owl_counter_widget/__manifest__.py) | Déclaration des assets `web.assets_backend` et `web.assets_unit_tests` |
 | [`owl_widgets.test.js`](odoo_owl_counter_widget/static/tests/owl_widgets.test.js) | Tests JS hoot (`mountView`, `click`, `expect`) |
 
@@ -74,6 +75,7 @@ It ships `counter` (integer with − / + buttons, no buttons when read-only) and
 | [`status_badge_field.js`](odoo_owl_counter_widget/static/src/status_badge_field/status_badge_field.js) | Label read from the field definition, default colors and `colors` option |
 | [`char_counter_field.js`](odoo_owl_counter_widget/static/src/char_counter_field/char_counter_field.js) | Text input with `useInputField`, local state: `useState`, `t-ref`, `useRecordObserver` |
 | [`confirm_toggle_field.js`](odoo_owl_counter_widget/static/src/confirm_toggle_field/confirm_toggle_field.js) | Extending an Odoo widget, `useService("dialog")`, `ConfirmationDialog` |
+| [`dashboard.js`](odoo_owl_counter_widget/static/src/dashboard/dashboard.js) | Full screen (client action): `Layout`, `orm` and `action` services, `onWillStart` |
 | [`__manifest__.py`](odoo_owl_counter_widget/__manifest__.py) | `web.assets_backend` and `web.assets_unit_tests` asset declarations |
 | [`owl_widgets.test.js`](odoo_owl_counter_widget/static/tests/owl_widgets.test.js) | Hoot JS tests (`mountView`, `click`, `expect`) |
 
