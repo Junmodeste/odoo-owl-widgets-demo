@@ -9,6 +9,7 @@ class OwlDemoTask(models.Model):
 
     name = fields.Char(required=True)
     quantity = fields.Integer(default=1)
+    message = fields.Char()
     state = fields.Selection(
         [
             ("draft", "Draft"),
