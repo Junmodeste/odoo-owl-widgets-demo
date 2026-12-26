@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="odoo_owl_counter_widget.Dashboard">
+        <!-- Layout : le cadre standard d'Odoo (fil d'Ariane et boutons en haut) -->
+        <Layout className="'o_owl_demo_dashboard'" display="{ controlPanel: {} }">
+            <t t-set-slot="layout-buttons">
+                <button type="button" class="btn btn-secondary o_dashboard_refresh" t-on-click="() => this.load()">Refresh</button>
+            </t>
+            <div class="container-fluid py-3">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-3">
+                    <div t-foreach="state.cards" t-as="card" t-key="card.state" class="col">
+                        <!-- Un vrai bouton : utilisable au clavier sans code en plus -->
+                        <button type="button" class="btn btn-light border w-100 p-3 text-start o_dashboard_card"
+                                t-att-data-state="card.state" t-on-click="() => this.openTasks(card)">
+                            <span class="badge rounded-pill" t-att-class="'text-bg-' + (colors[card.state] || 'secondary')" t-esc="card.label"/>
+                            <span class="d-block fs-1 fw-bold o_dashboard_count" t-esc="card.count"/>
+                            <span class="d-block text-muted">Total quantity: <t t-esc="card.quantity"/></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </Layout>
+    </t>
+
+</templates>

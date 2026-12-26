@@ -11,7 +11,7 @@ import { registry } from "@web/core/registry";
 import { standardFieldProps } from "@web/views/fields/standard_field_props";
 
 // Couleur Bootstrap par défaut pour chaque valeur ; "secondary" sinon.
-const DEFAULT_COLORS = {
+export const DEFAULT_COLORS = {
     draft: "secondary",
     in_progress: "info",
     done: "success",
