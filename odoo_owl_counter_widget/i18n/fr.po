@@ -125,3 +125,20 @@ msgstr "Message"
 #: code:addons/odoo_owl_counter_widget/static/src/char_counter_field/char_counter_field.js:0
 msgid "Text with Character Counter"
 msgstr "Texte avec compteur de caractères"
+
+#. module: odoo_owl_counter_widget
+#: model:ir.model.fields,field_description:odoo_owl_counter_widget.field_owl_demo_task__invoiced
+msgid "Invoiced"
+msgstr "Facturé"
+
+#. module: odoo_owl_counter_widget
+#. odoo-javascript
+#: code:addons/odoo_owl_counter_widget/static/src/confirm_toggle_field/confirm_toggle_field.js:0
+msgid "Toggle with Confirmation"
+msgstr "Interrupteur avec confirmation"
+
+#. module: odoo_owl_counter_widget
+#. odoo-javascript
+#: code:addons/odoo_owl_counter_widget/static/src/confirm_toggle_field/confirm_toggle_field.js:0
+msgid "Turn on \"%s\"?"
+msgstr "Activer « %s » ?"

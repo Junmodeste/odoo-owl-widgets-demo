@@ -13,6 +13,7 @@ class TestInstall(TransactionCase):
         self.assertIn('widget="counter"', arch)
         self.assertIn('widget="status_badge"', arch)
         self.assertIn('widget="char_counter"', arch)
+        self.assertIn('widget="confirm_toggle"', arch)
 
     def test_demo_data(self):
         module = self.env["ir.module.module"].search([("name", "=", "odoo_owl_counter_widget")])
