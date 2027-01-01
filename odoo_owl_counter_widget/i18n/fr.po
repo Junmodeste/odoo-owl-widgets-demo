@@ -195,3 +195,9 @@ msgstr "Lignes copiées : %s"
 #: code:addons/odoo_owl_counter_widget/static/src/copy_list/copy_list_view.js:0
 msgid "The browser refused the copy. Open Odoo with an https address."
 msgstr "Le navigateur a refusé la copie. Ouvrez Odoo avec une adresse https."
+
+#. module: odoo_owl_counter_widget
+#. odoo-javascript
+#: code:addons/odoo_owl_counter_widget/static/src/whatsapp_link/whatsapp_link.xml:0
+msgid "Send with WhatsApp"
+msgstr "Envoyer par WhatsApp"
