@@ -1,4 +1,4 @@
-import { expect, test } from "@odoo/hoot";
+import { describe, expect, test } from "@odoo/hoot";
 import { waitFor } from "@odoo/hoot-dom";
 import {
     contains,
@@ -9,6 +9,9 @@ import {
     patchWithCleanup,
     webModels,
 } from "@web/../tests/web_test_helpers";
+
+// Sur téléphone, les listes n'ont pas de cases à cocher.
+describe.current.tags("desktop");
 
 class Task extends models.Model {
     _name = "owl.demo.task";
