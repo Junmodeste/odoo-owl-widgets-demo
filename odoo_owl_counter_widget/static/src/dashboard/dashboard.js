@@ -11,10 +11,11 @@ import { useService } from "@web/core/utils/hooks";
 import { Layout } from "@web/search/layout";
 import { standardActionServiceProps } from "@web/webclient/actions/action_plugin";
 import { DEFAULT_COLORS } from "../status_badge_field/status_badge_field";
+import { TaskChart } from "./task_chart";
 
 export class OwlDemoDashboard extends Component {
     static template = "odoo_owl_counter_widget.Dashboard";
-    static components = { Layout };
+    static components = { Layout, TaskChart };
     props = useProps(standardActionServiceProps);
 
     setup() {
