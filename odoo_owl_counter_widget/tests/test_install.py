@@ -15,6 +15,10 @@ class TestInstall(TransactionCase):
         self.assertIn('widget="char_counter"', arch)
         self.assertIn('widget="confirm_toggle"', arch)
 
+    def test_list_view_uses_js_class(self):
+        arch = self.env["owl.demo.task"].get_views([(False, "list")])["views"]["list"]["arch"]
+        self.assertIn('js_class="owl_demo_copy_list"', arch)
+
     def test_demo_data(self):
         module = self.env["ir.module.module"].search([("name", "=", "odoo_owl_counter_widget")])
         if not module.demo:
