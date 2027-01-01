@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="odoo_owl_counter_widget.TaskChart">
+        <div class="border rounded p-3 o_dashboard_chart">
+            <h2 class="fs-4">Quantity by state</h2>
+            <!-- Chart.js a besoin d'un parent positionné, avec une hauteur fixe -->
+            <div class="position-relative" style="height: 260px">
+                <!-- Un canvas est muet pour un lecteur d'écran : les cartes donnent les mêmes chiffres en texte -->
+                <canvas t-ref="canvas" role="img" aria-label="Quantity by state"/>
+            </div>
+        </div>
+    </t>
+
+</templates>

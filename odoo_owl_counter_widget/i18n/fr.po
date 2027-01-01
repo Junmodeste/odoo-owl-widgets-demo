@@ -171,3 +171,9 @@ msgstr "Tâches : %s"
 #: code:addons/odoo_owl_counter_widget/static/src/dashboard/dashboard.xml:0
 msgid "Total quantity:"
 msgstr "Quantité totale :"
+
+#. module: odoo_owl_counter_widget
+#. odoo-javascript
+#: code:addons/odoo_owl_counter_widget/static/src/dashboard/task_chart.xml:0
+msgid "Quantity by state"
+msgstr "Quantité par état"
