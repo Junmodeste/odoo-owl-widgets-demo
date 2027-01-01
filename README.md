@@ -9,13 +9,13 @@
 ## Français
 
 Le module `odoo_owl_counter_widget` montre, avec un code commenté en français, comment écrire des widgets de champ et un écran complet OWL pour Odoo 20.
-Il fournit `counter` (entier avec boutons − / +, sans boutons en lecture seule), `status_badge` (champ selection affiché en badge coloré), `char_counter` (texte avec compteur de caractères), `confirm_toggle` (interrupteur qui demande confirmation) et un tableau de bord, ainsi qu'un petit modèle de démo pour les essayer.
+Il fournit `counter` (entier avec boutons − / +, sans boutons en lecture seule), `status_badge` (champ selection affiché en badge coloré), `char_counter` (texte avec compteur de caractères), `confirm_toggle` (interrupteur qui demande confirmation), `whatsapp_link` (lien WhatsApp avec le message déjà écrit), une liste avec un bouton « Copier » et un tableau de bord avec un graphique, ainsi qu'un petit modèle de démo pour les essayer.
 
 ![Formulaire de démo](odoo_owl_counter_widget/static/description/form.jpg)
 
-![Liste des tâches de démo, un badge par état](odoo_owl_counter_widget/static/description/list.jpg)
+![Liste des tâches de démo, deux lignes cochées et le bouton Copier](odoo_owl_counter_widget/static/description/list.jpg)
 
-![Tableau de bord, une carte par état](odoo_owl_counter_widget/static/description/dashboard.jpg)
+![Tableau de bord, une carte par état et un graphique](odoo_owl_counter_widget/static/description/dashboard.jpg)
 
 ### À lire
 
@@ -27,6 +27,9 @@ Il fournit `counter` (entier avec boutons − / +, sans boutons en lecture seule
 | [`char_counter_field.js`](odoo_owl_counter_widget/static/src/char_counter_field/char_counter_field.js) | Saisie de texte avec `useInputField`, état local : `proxy`, `signal.ref`, `useEffect` |
 | [`confirm_toggle_field.js`](odoo_owl_counter_widget/static/src/confirm_toggle_field/confirm_toggle_field.js) | Hériter d'un widget d'Odoo, `useService("dialog")`, `ConfirmationDialog` |
 | [`dashboard.js`](odoo_owl_counter_widget/static/src/dashboard/dashboard.js) | Écran entier (action client) : `Layout`, services `orm` et `action`, `onWillStart` |
+| [`task_chart.js`](odoo_owl_counter_widget/static/src/dashboard/task_chart.js) | Graphique Chart.js chargé à la demande : `useChart` |
+| [`copy_list_view.js`](odoo_owl_counter_widget/static/src/copy_list/copy_list_view.js) | Étendre une vue liste (`js_class`) : contrôleur, boutons, lignes cochées, presse-papiers |
+| [`whatsapp_link.js`](odoo_owl_counter_widget/static/src/whatsapp_link/whatsapp_link.js) | Widget de vue `<widget>` : `standardWidgetProps`, `fieldDependencies`, `registry.category("view_widgets")` |
 | [`__manifest__.py`](odoo_owl_counter_widget/__manifest__.py) | Déclaration des assets `web.assets_backend` et `web.assets_unit_tests` |
 | [`owl_widgets.test.js`](odoo_owl_counter_widget/static/tests/owl_widgets.test.js) | Tests JS hoot (`mountView`, `click`, `expect`) |
 
@@ -37,7 +40,13 @@ Utilisation dans une vue :
 <field name="state" widget="status_badge" options="{'colors': {'done': 'success'}}"/>
 <field name="message" widget="char_counter" options="{'max': 80}"/>
 <field name="invoiced" widget="confirm_toggle"/>
+<widget name="whatsapp_link" options="{'field': 'message'}"/>
+<list js_class="owl_demo_copy_list">...</list>
 ```
+
+Le bouton « Copier » a besoin d'une adresse https (ou de `localhost`) : sans elle, le navigateur refuse l'accès au presse-papiers et un message le dit. Le lien WhatsApp ouvre `wa.me` dans un nouvel onglet ; c'est l'utilisateur qui choisit le contact et envoie.
+
+*The "Copy" button needs an https address (or `localhost`): without it the browser refuses access to the clipboard, and a message says so. The WhatsApp link opens `wa.me` in a new tab; the user picks the contact and sends the message.*
 
 ### Prérequis
 
@@ -66,7 +75,7 @@ Koffi Modeste Junior — [@Junmodeste](https://github.com/Junmodeste)
 ## English
 
 The `odoo_owl_counter_widget` module shows, with code commented in French, how to write OWL field widgets and a full screen for Odoo 20.
-It ships `counter` (integer with − / + buttons, no buttons when read-only), `status_badge` (selection field shown as a colored badge), `char_counter` (text with a character counter), `confirm_toggle` (toggle that asks for confirmation) and a dashboard, plus a small demo model to try them.
+It ships `counter` (integer with − / + buttons, no buttons when read-only), `status_badge` (selection field shown as a colored badge), `char_counter` (text with a character counter), `confirm_toggle` (toggle that asks for confirmation), `whatsapp_link` (WhatsApp link with the message already written), a list with a "Copy" button and a dashboard with a chart, plus a small demo model to try them.
 
 ### What to read
 
@@ -78,6 +87,9 @@ It ships `counter` (integer with − / + buttons, no buttons when read-only), `s
 | [`char_counter_field.js`](odoo_owl_counter_widget/static/src/char_counter_field/char_counter_field.js) | Text input with `useInputField`, local state: `proxy`, `signal.ref`, `useEffect` |
 | [`confirm_toggle_field.js`](odoo_owl_counter_widget/static/src/confirm_toggle_field/confirm_toggle_field.js) | Extending an Odoo widget, `useService("dialog")`, `ConfirmationDialog` |
 | [`dashboard.js`](odoo_owl_counter_widget/static/src/dashboard/dashboard.js) | Full screen (client action): `Layout`, `orm` and `action` services, `onWillStart` |
+| [`task_chart.js`](odoo_owl_counter_widget/static/src/dashboard/task_chart.js) | Chart.js chart loaded on demand: `useChart` |
+| [`copy_list_view.js`](odoo_owl_counter_widget/static/src/copy_list/copy_list_view.js) | Extending a list view (`js_class`): controller, buttons, selected rows, clipboard |
+| [`whatsapp_link.js`](odoo_owl_counter_widget/static/src/whatsapp_link/whatsapp_link.js) | `<widget>` view widget: `standardWidgetProps`, `fieldDependencies`, `registry.category("view_widgets")` |
 | [`__manifest__.py`](odoo_owl_counter_widget/__manifest__.py) | `web.assets_backend` and `web.assets_unit_tests` asset declarations |
 | [`owl_widgets.test.js`](odoo_owl_counter_widget/static/tests/owl_widgets.test.js) | Hoot JS tests (`mountView`, `click`, `expect`) |
 
