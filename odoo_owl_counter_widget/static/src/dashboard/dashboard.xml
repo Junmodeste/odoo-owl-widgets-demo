@@ -19,6 +19,9 @@
                         </button>
                     </div>
                 </div>
+                <div class="mt-3">
+                    <TaskChart cards="state.cards"/>
+                </div>
             </div>
         </Layout>
     </t>
