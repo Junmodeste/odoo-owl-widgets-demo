@@ -14,6 +14,7 @@ class TestInstall(TransactionCase):
         self.assertIn('widget="status_badge"', arch)
         self.assertIn('widget="char_counter"', arch)
         self.assertIn('widget="confirm_toggle"', arch)
+        self.assertIn('<widget name="whatsapp_link"', arch)
 
     def test_list_view_uses_js_class(self):
         arch = self.env["owl.demo.task"].get_views([(False, "list")])["views"]["list"]["arch"]
