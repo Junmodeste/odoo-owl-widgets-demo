@@ -4,7 +4,8 @@
         <field name="name">owl.demo.task.list</field>
         <field name="model">owl.demo.task</field>
         <field name="arch" type="xml">
-            <list>
+            <!-- js_class : nom de la vue dans le registre JS `views` -->
+            <list js_class="owl_demo_copy_list">
                 <field name="name"/>
                 <field name="quantity"/>
                 <!-- Les widgets de champ fonctionnent aussi en liste -->

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-name="odoo_owl_counter_widget.CopyListButtons">
+        <!-- Garder les boutons d'origine -->
+        <t t-call="web.ListView.Buttons"/>
+        <!-- isDomainSelected : « tout sélectionner » sur plusieurs pages. Le navigateur n'a
+             que la page affichée : mieux vaut pas de bouton qu'une copie incomplète. -->
+        <button t-if="this.hasSelectedRecords and !this.isDomainSelected" type="button"
+                class="btn btn-secondary o_copy_rows" t-on-click="this.copySelection">Copy</button>
+    </t>
+
+</templates>
