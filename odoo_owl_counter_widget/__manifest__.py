@@ -4,7 +4,7 @@
     "version": "18.0.1.3.1",
     "category": "Hidden/Tools",
     "license": "LGPL-3",
-    "author": "Koffi Modeste Junior",
+    "author": "Modeste Junior Koffi",
     "website": "https://github.com/Junmodeste/odoo-owl-widgets-demo",
     "depends": ["web"],
     "data": [
