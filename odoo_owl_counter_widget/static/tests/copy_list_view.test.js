@@ -9,6 +9,7 @@ import {
     patchWithCleanup,
     webModels,
 } from "@web/../tests/web_test_helpers";
+import { CopyListController } from "@odoo_owl_counter_widget/copy_list/copy_list_view";
 
 // Sur téléphone, les listes n'ont pas de cases à cocher.
 describe.current.tags("desktop");
@@ -80,6 +81,20 @@ test("copy list: warns when the browser refuses the clipboard", async () => {
     await contains(".o_copy_rows").click();
     await waitFor(".o_notification:contains('The browser refused the copy')");
     expect(".o_notification").toHaveCount(1);
+});
+
+test("copy list: a formatting error is not reported as a browser refusal", async () => {
+    expect.errors(1);
+    patchWithCleanup(CopyListController.prototype, {
+        getSelectionText() {
+            throw new Error("Broken value");
+        },
+    });
+    await mountList();
+    await selectRow(0);
+    await contains(".o_copy_rows").click();
+    await expect.waitForErrors(["Broken value"]);
+    expect(".o_notification").toHaveCount(0);
 });
 
 test("copy list: no button when rows of other pages are selected too", async () => {
