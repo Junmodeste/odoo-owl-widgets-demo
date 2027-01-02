@@ -1,7 +1,7 @@
 {
     "name": "OWL Widgets Demo",
     "summary": "Educational OWL examples for Odoo 18: field widgets and a dashboard",
-    "version": "18.0.1.3.0",
+    "version": "18.0.1.3.1",
     "category": "Hidden/Tools",
     "license": "LGPL-3",
     "author": "Koffi Modeste Junior",
