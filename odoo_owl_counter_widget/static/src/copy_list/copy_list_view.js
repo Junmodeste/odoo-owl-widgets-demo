@@ -45,9 +45,11 @@ export class CopyListController extends ListController {
 
     async copySelection() {
         const count = this.model.root.selection.length;
+        // Hors du try : une erreur de mise en forme n'est pas un refus du navigateur.
+        const text = this.getSelectionText();
         try {
             // Le navigateur ne donne le presse-papiers qu'en https (ou sur localhost).
-            await navigator.clipboard.writeText(this.getSelectionText());
+            await navigator.clipboard.writeText(text);
         } catch {
             this.notification.add(
                 _t("The browser refused the copy. Open Odoo with an https address."),
